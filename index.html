@@ -585,11 +585,11 @@ body.page-home .home-event5{display:grid}
 @media(max-width:640px){.home-event5{grid-template-columns:1fr}.home-event5-media{min-height:210px;height:210px}}
 .hero-event6{position:relative;display:block;height:clamp(270px,28vw,390px);margin:30px 0 20px;border:1.5px solid var(--ink);background:var(--deep);overflow:hidden;box-shadow:9px 9px 0 var(--amber)}
 .hero-event6-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center center;background:var(--deep);display:block;transition:transform .8s ease,filter .8s ease}.hero-event6:hover .hero-event6-bg{transform:scale(1.01);filter:saturate(1.08)}
-.hero-event6-overlay{position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:flex-start;background:linear-gradient(180deg,rgba(36,9,13,.18),transparent 38%);padding:20px}.hero-event6 .coming-soon{margin:0;transform:rotate(-2deg) scale(1.08);box-shadow:6px 6px 0 var(--amber)}
-.coming-soon{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid var(--crimson);background:var(--crimson);color:#fff3e2;font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;position:relative;overflow:hidden;box-shadow:4px 4px 0 var(--amber)}
-.coming-soon::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.34) 48%,transparent 72%);transform:translateX(-120%);animation:comingShimmer 3.2s ease-in-out infinite}.coming-soon i{width:7px;height:7px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 0 rgba(245,184,65,.8);animation:comingPulse 1.8s ease-out infinite;position:relative;z-index:1}.coming-soon{z-index:0}.coming-soon>*{position:relative;z-index:1}@keyframes comingShimmer{0%,35%{transform:translateX(-120%)}65%,100%{transform:translateX(120%)}}@keyframes comingPulse{0%{box-shadow:0 0 0 0 rgba(245,184,65,.8)}70%{box-shadow:0 0 0 8px rgba(245,184,65,0)}100%{box-shadow:0 0 0 0 rgba(245,184,65,0)}}
-@media(prefers-reduced-motion:reduce){.hero-event6-bg,.coming-soon::after,.coming-soon i{animation:none!important;transition:none!important}.coming-soon i{box-shadow:none}}
-@media(max-width:640px){.hero-event6{height:300px;margin-top:24px;box-shadow:6px 6px 0 var(--amber)}.hero-event6-overlay{padding:14px}.hero-event6 .coming-soon{transform:rotate(-2deg) scale(1.02)}}
+.hero-event6-overlay{position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:flex-start;background:linear-gradient(180deg,rgba(36,9,13,.18),transparent 38%);padding:20px}.hero-event6 .event6-status{margin:0;transform:rotate(-2deg) scale(1.08);box-shadow:6px 6px 0 var(--amber)}
+.event6-status{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid var(--crimson);background:var(--crimson);color:#fff3e2;font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;position:relative;overflow:hidden;box-shadow:4px 4px 0 var(--amber)}
+.event6-status::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.34) 48%,transparent 72%);transform:translateX(-120%);animation:event6Shimmer 3.2s ease-in-out infinite}.event6-status i{width:7px;height:7px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 0 rgba(245,184,65,.8);animation:event6Pulse 1.8s ease-out infinite;position:relative;z-index:1}.event6-status{z-index:0}.event6-status>*{position:relative;z-index:1}@keyframes event6Shimmer{0%,35%{transform:translateX(-120%)}65%,100%{transform:translateX(120%)}}@keyframes event6Pulse{0%{box-shadow:0 0 0 0 rgba(245,184,65,.8)}70%{box-shadow:0 0 0 8px rgba(245,184,65,0)}100%{box-shadow:0 0 0 0 rgba(245,184,65,0)}}
+@media(prefers-reduced-motion:reduce){.hero-event6-bg,.event6-status::after,.event6-status i{animation:none!important;transition:none!important}.event6-status i{box-shadow:none}}
+@media(max-width:640px){.hero-event6{height:300px;margin-top:24px;box-shadow:6px 6px 0 var(--amber)}.hero-event6-overlay{padding:14px}.hero-event6 .event6-status{transform:rotate(-2deg) scale(1.02)}}
 </style>
 <noscript><style>.rv{opacity:1!important;transform:none!important}.lm>span{transform:none!important}</style></noscript>
 <script type="application/ld+json">
@@ -657,7 +657,7 @@ body.page-home .home-event5{display:grid}
       </div>
       <a class="hero-event6 rv" style="--d:.65s" href="event-06.html" aria-label="Event 6 completed in Garoowe — open event details">
         <img class="hero-event6-bg" src="assets/images/Event-06/IMG-20261224-WA0058.jpg" alt="Women gathered at Hoyga Hodan Event 6 in Garoowe" loading="eager" fetchpriority="high">
-        <span class="hero-event6-overlay"><span class="coming-soon" role="status"><i aria-hidden="true"></i>Coming soon</span></span>
+        <span class="hero-event6-overlay"><span class="event6-status" role="status"><i aria-hidden="true"></i>Completed</span></span>
       </a>
       <div class="scroll-cue rv" style="--d:.7s"><i></i>Scroll the story</div>
     </div>
